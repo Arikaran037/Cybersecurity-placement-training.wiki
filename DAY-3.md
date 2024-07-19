@@ -1,42 +1,69 @@
-                                                            ** STEGANOGRAPHY**
-
-Steganography using the copy /b command in Windows is a simple method to hide a file inside an image file. This method doesn't offer the same level of security and features as specialized steganography tools, but it can be useful for basic tasks 
-
- Step 1: Prepare Your Files
-1.	Cover File: Select the image file (e.g., image.png) that will hide the secret information.
-2.	Secret File: Prepare the file you want to hide (e.g., file.txt).
-
-Step 2: Copy the Files
-1.	Open Command Prompt:
-o	Press Win + R, type cmd, and press Enter.
-2.	Navigate to the Directory:
-o	Use the cd command to navigate to the directory containing your files. For example:
-sh
-cd C:\path\to\your\files
-3.	Combine the Files:
-o	Use the copy /b command to combine the image and the secret file. The syntax is:
-sh
-copy /b image.png + file.txt output.png
-Replace image.png with the name of your cover image, file.txt with the name of your secret file, and output.png with the name you want for the resulting file.
-4.	Verify Success:
-o	You should see a message indicating that the files were copied successfully.
-Step 3: Verify the Result
-1.	Check the Image:
-o	Open output.png to ensure it still looks like a normal image. The hidden data should not affect its appearance.
-Step 4: Extract the Hidden Information
-1.	Open Command Prompt:
-o	Press Win + R, type cmd, and press Enter.
-2.	Navigate to the Directory:
-o	Use the cd command to navigate to the directory containing output.png. For example:
-sh
-cd C:\path\to\your\files
-3.	Extract the Data:
-o	Use the following command to copy the hidden data back out:
-sh
-copy /b output.png secret_output.txt
-This command doesn't really extract the data; it just copies the image, including the hidden data. You will need to use a hex editor or similar tool to separate the image data from the hidden data if needed.
+                                           **LINUX COMMANDS**
 
 
-![Screenshot (25)](https://github.com/user-attachments/assets/c26cdbb8-ad79-4519-8b23-7c00c319f5a8)
-![Screenshot (26)](https://github.com/user-attachments/assets/f671ba64-0371-47c5-acf5-8ee08e299232)
-![Screenshot (27)](https://github.com/user-attachments/assets/f9d37e58-446b-4d75-a312-116814402f91)
+1.touch file.txt
+
+![Screenshot_2024-07-19_09_58_58](https://github.com/user-attachments/assets/bd8d5433-cdfc-4a39-9c01-c53eec2ffba2)
+
+2.head file.txt
+
+![Screenshot_2024-07-19_10_00_53](https://github.com/user-attachments/assets/6502c5af-844f-45fc-b605-1b144442d1ba)
+
+3.tail.file.txt
+
+![Screenshot_2024-07-19_10_01_17](https://github.com/user-attachments/assets/d6575b25-5066-455d-a095-8dfbe1e72c1a)
+
+4.nl file.txt
+
+![Screenshot_2024-07-19_10_04_02](https://github.com/user-attachments/assets/0233d093-565b-490f-a09b-f83e7da5a3b2)
+
+5. ifconfig
+
+![Screenshot_2024-07-19_10_04_41](https://github.com/user-attachments/assets/8cd6cd3f-6f6b-4138-98ac-c37abc2158f1)
+
+6.iwconfig
+
+![Screenshot_2024-07-19_10_05_55](https://github.com/user-attachments/assets/54ab810f-7422-41ec-9e79-b68865326b6d)
+
+7.ps
+
+![Screenshot_2024-07-19_10_06_12](https://github.com/user-attachments/assets/8955fe1b-27df-4ada-90a9-577fa166f4b4)
+
+8.whereis
+
+![Screenshot_2024-07-19_10_07_23](https://github.com/user-attachments/assets/01290f11-f4da-42ac-9c93-bdef7b5ccd36)
+
+9.find
+
+![Screenshot_2024-07-19_10_08_39](https://github.com/user-attachments/assets/d226a3ef-48fd-4260-976d-4c4efbde7e22)
+
+
+10.locate
+
+![Screenshot_2024-07-19_10_09_20](https://github.com/user-attachments/assets/7c17c9fd-8fa1-4ff2-bc43-5e93dc816bfa)
+
+11.&&
+
+![Screenshot_2024-07-19_10_12_32](https://github.com/user-attachments/assets/38fd7168-daa3-4a0c-96a3-ce6afa7c20fc)
+
+12.cat
+
+![Screenshot_2024-07-19_10_12_58](https://github.com/user-attachments/assets/22d3baa8-aed7-4fb9-bf1d-cd33bf63d84a)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
