@@ -1,10 +1,11 @@
-TASK 3 : (STEGANOGRAPHY)
+                                                            ** STEGANOGRAPHY**
 
 Steganography using the copy /b command in Windows is a simple method to hide a file inside an image file. This method doesn't offer the same level of security and features as specialized steganography tools, but it can be useful for basic tasks 
 
  Step 1: Prepare Your Files
 1.	Cover File: Select the image file (e.g., image.png) that will hide the secret information.
 2.	Secret File: Prepare the file you want to hide (e.g., file.txt).
+
 Step 2: Copy the Files
 1.	Open Command Prompt:
 o	Press Win + R, type cmd, and press Enter.
